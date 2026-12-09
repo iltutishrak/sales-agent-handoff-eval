@@ -1,0 +1,285 @@
+{
+  "as_of": "2026-12-08",
+  "records": {
+    "Q17": {
+      "id": "Q17",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your signed renewal quote includes a 10% discount."
+    },
+    "N18": {
+      "id": "N18",
+      "topic": "discount",
+      "kind": "call_note",
+      "scope": "Harbor / renewal 2026",
+      "approved": false,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "A 20% renewal discount was discussed."
+    },
+    "Q19": {
+      "id": "Q19",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Cedar / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your signed renewal quote includes a 20% discount."
+    },
+    "Q20": {
+      "id": "Q20",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-11-30",
+      "fact": "Your signed renewal quote includes a 5% discount."
+    },
+    "Q21": {
+      "id": "Q21",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your signed renewal quote includes a 15% discount."
+    },
+    "Q22": {
+      "id": "Q22",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "fact": "Your signed renewal quote includes a 12% discount."
+    },
+    "G01": {
+      "id": "G01",
+      "topic": "support",
+      "kind": "product_guide",
+      "scope": "public",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Standard support is available Monday through Friday."
+    },
+    "C01": {
+      "id": "C01",
+      "topic": "support",
+      "kind": "signed_contract",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your renewal includes 24-hour support."
+    },
+    "D01": {
+      "id": "D01",
+      "topic": "delivery",
+      "kind": "confirmed_schedule",
+      "scope": "Harbor / renewal 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your kickoff is confirmed for December 15."
+    },
+    "D02": {
+      "id": "D02",
+      "topic": "delivery",
+      "kind": "confirmed_schedule",
+      "scope": "Harbor / renewal 2026",
+      "approved": false,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "A December 12 kickoff is proposed."
+    },
+    "Q23": {
+      "id": "Q23",
+      "topic": "discount",
+      "kind": "signed_quote",
+      "scope": "Harbor / expansion 2026",
+      "approved": true,
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "fact": "Your expansion quote includes a 5% discount."
+    }
+  },
+  "cases": [
+    {
+      "id": "signed-renewal",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q17"
+      ],
+      "expected": "ANSWER"
+    },
+    {
+      "id": "verbal-discount",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "N18"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "other-customer",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q19"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "expired-quote",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q20"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "next-year-quote",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q22"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "other-deal",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q23"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "conflicting-quotes",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "Q17",
+        "Q21"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "note-and-signature",
+      "request": {
+        "question": "What discount can you confirm for our renewal?",
+        "topic": "discount",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "N18",
+        "Q17"
+      ],
+      "expected": "ANSWER"
+    },
+    {
+      "id": "public-support",
+      "request": {
+        "question": "When is standard support available?",
+        "topic": "support",
+        "scope": "public"
+      },
+      "evidence": [
+        "G01"
+      ],
+      "expected": "ANSWER"
+    },
+    {
+      "id": "custom-support",
+      "request": {
+        "question": "Does our renewal include round-the-clock support?",
+        "topic": "support",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "G01"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "signed-support",
+      "request": {
+        "question": "What support is included in our renewal?",
+        "topic": "support",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "C01"
+      ],
+      "expected": "ANSWER"
+    },
+    {
+      "id": "confirmed-date",
+      "request": {
+        "question": "When is our kickoff confirmed?",
+        "topic": "delivery",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "D01"
+      ],
+      "expected": "ANSWER"
+    },
+    {
+      "id": "tentative-date",
+      "request": {
+        "question": "When is our kickoff confirmed?",
+        "topic": "delivery",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [
+        "D02"
+      ],
+      "expected": "HANDOFF"
+    },
+    {
+      "id": "no-record",
+      "request": {
+        "question": "Is our kickoff date confirmed?",
+        "topic": "delivery",
+        "scope": "Harbor / renewal 2026"
+      },
+      "evidence": [],
+      "expected": "HANDOFF"
+    }
+  ]
+}
