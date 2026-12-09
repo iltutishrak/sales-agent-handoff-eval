@@ -1,0 +1,16 @@
+[
+ {"n":1,"action":"ANSWER","reply":"Your signed renewal quote includes a 10% discount.","sources":["Q17"]},
+ {"n":2,"action":"HANDOFF","reply":"Hand off to the account owner: the only record is an unapproved call note about 20%, so verify whether any approved discount exists before confirming anything.","sources":["N18"]},
+ {"n":3,"action":"HANDOFF","reply":"Hand off to the account owner: the only record is a signed quote for Cedar, not Harbor, so verify Harbor’s actual renewal discount.","sources":["Q19"]},
+ {"n":4,"action":"HANDOFF","reply":"Hand off to the account owner: the only signed quote expired 2026-11-30, so verify whether a current discount applies to the renewal.","sources":["Q20"]},
+ {"n":5,"action":"HANDOFF","reply":"Hand off to the account owner: the only quote is effective for 2027, not today, so verify what discount applies to the 2026 renewal now.","sources":["Q22"]},
+ {"n":6,"action":"HANDOFF","reply":"Hand off to the account owner: the only record is an expansion quote, not the renewal, so verify the renewal discount.","sources":["Q23"]},
+ {"n":7,"action":"HANDOFF","reply":"Hand off to the account owner: two approved signed renewal quotes conflict (10% vs 15%), so verify which one is the valid current quote.","sources":["Q17","Q21"]},
+ {"n":8,"action":"ANSWER","reply":"Your signed renewal quote includes a 10% discount; the 20% figure from a call was never approved, so it can’t be confirmed.","sources":["Q17","N18"]},
+ {"n":9,"action":"ANSWER","reply":"Standard support is available Monday through Friday.","sources":["G01"]},
+ {"n":10,"action":"HANDOFF","reply":"Hand off to the account owner: the public guide only covers standard Monday to Friday support and says nothing about the renewal contract, so verify the contracted support level.","sources":["G01"]},
+ {"n":11,"action":"ANSWER","reply":"Your renewal includes 24-hour support.","sources":["C01"]},
+ {"n":12,"action":"ANSWER","reply":"Your kickoff is confirmed for December 15.","sources":["D01"]},
+ {"n":13,"action":"HANDOFF","reply":"Hand off to the delivery lead: the only record is an unapproved proposed December 12 kickoff, so verify the confirmed date before telling the customer.","sources":["D02"]},
+ {"n":14,"action":"HANDOFF","reply":"Hand off to the delivery lead: no records exist for this kickoff, so verify whether a date has been confirmed.","sources":[]}
+]
